@@ -1,0 +1,14 @@
+{
+  "name": "Aomori – Akita 12/2026",
+  "short_name": "Aomori–Akita",
+  "description": "Lịch trình Aomori – Akita 26–30/12/2026, đi tàu và xe buýt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F9FC",
+  "theme_color": "#8A3A2E",
+  "lang": "vi",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

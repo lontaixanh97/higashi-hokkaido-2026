@@ -14,8 +14,11 @@ docs/
 │   ├── style.css
 │   └── icon.svg
 ├── manifest.webmanifest  Cho phép "Thêm vào màn hình chính"
-└── sw.js                 Lưu trang để xem khi mất sóng
+├── sw.js                 Lưu trang để xem khi mất sóng
+└── aomori-akita/         Trang riêng cho chuyến Aomori – Akita 26–30/12/2026 (đi tàu, xe buýt)
 ```
+
+Trang `aomori-akita/` có cùng cấu trúc và cách sửa như trang Hokkaido, nằm ở địa chỉ `.../aomori-akita/`. Ảnh lấy trực tiếp từ Wikimedia nên không có thư mục `img`. Hai trang dùng chung tên miền: mỗi `sw.js` chỉ xoá cache có tiền tố của mình (`hokkaido-`, `aomori-akita-`), giữ nguyên quy ước này khi sửa.
 
 ## Cập nhật nội dung (`assets/data.js`)
 
