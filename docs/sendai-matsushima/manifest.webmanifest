@@ -1,0 +1,14 @@
+{
+  "name": "Sendai – Matsushima 12/2026",
+  "short_name": "Matsushima",
+  "description": "Lịch trình Sendai và vịnh Matsushima 26–30/12/2026, đi tàu và xe buýt",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F9FC",
+  "theme_color": "#2B6A8C",
+  "lang": "vi",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

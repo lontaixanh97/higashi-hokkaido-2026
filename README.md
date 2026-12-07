@@ -15,10 +15,11 @@ docs/
 │   └── icon.svg
 ├── manifest.webmanifest  Cho phép "Thêm vào màn hình chính"
 ├── sw.js                 Lưu trang để xem khi mất sóng
-└── aomori-akita/         Trang riêng cho chuyến Aomori – Akita 26–30/12/2026 (đi tàu, xe buýt)
+├── aomori-akita/         Trang riêng cho chuyến Aomori – Akita 26–30/12/2026 (đi tàu, xe buýt)
+└── sendai-matsushima/    Trang riêng cho chuyến Sendai – vịnh Matsushima 26–30/12/2026 (một khách sạn, đi tàu)
 ```
 
-Trang `aomori-akita/` có cùng cấu trúc và cách sửa như trang Hokkaido, nằm ở địa chỉ `.../aomori-akita/`. Ảnh lấy trực tiếp từ Wikimedia nên không có thư mục `img`. Hai trang dùng chung tên miền: mỗi `sw.js` chỉ xoá cache có tiền tố của mình (`hokkaido-`, `aomori-akita-`), giữ nguyên quy ước này khi sửa.
+Hai trang `aomori-akita/` và `sendai-matsushima/` có cùng cấu trúc và cách sửa như trang Hokkaido, nằm ở địa chỉ `.../aomori-akita/` và `.../sendai-matsushima/`. Ở trang Sendai, bờ biển và nhãn bản đồ nằm trong `data.js` (`COAST_W`, `BORDERS`, `ISLES`, `LABELS`). Ảnh lấy trực tiếp từ Wikimedia nên không có thư mục `img`. Các trang dùng chung tên miền: mỗi `sw.js` chỉ xoá cache có tiền tố của mình (`hokkaido-`, `aomori-akita-`, `sendai-matsushima-`), giữ nguyên quy ước này khi sửa.
 
 ## Cập nhật nội dung (`assets/data.js`)
 
